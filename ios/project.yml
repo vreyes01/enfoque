@@ -1,0 +1,27 @@
+name: Enfoque
+options:
+  bundleIdPrefix: app.enfoque
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Enfoque:
+    type: application
+    platform: iOS
+    sources:
+      - Enfoque
+    info:
+      path: Enfoque/Info.plist
+      properties:
+        CFBundleDisplayName: Enfoque
+        UIBackgroundModes: [audio]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.enfoque.ios
+        TARGETED_DEVICE_FAMILY: "1"
